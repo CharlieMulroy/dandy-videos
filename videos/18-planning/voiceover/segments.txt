@@ -1,0 +1,10 @@
+0.95 4.27 | For sixty years the way we write code has never stopped changing
+4.49 6.89 | punch cards terminals laptops
+7.0 11.03 | and now an agent writes it while you watch but look at the other side of the desk
+11.2 12.15 | the plan
+12.23 19.46 | same sticky notes same board same person dragging cards from one column to the next we changed everything about how code gets written
+19.72 21.52 | and we still plan like it's twenty ten
+21.92 26.45 | your agents ship ten changes before lunch your jira board is wrong by noon
+26.98 27.97 | coding changed
+28.14 29.22 | planning should too
+29.84 35.37 | with dandy the plan is a live map of your project kept current by the agents doing the work

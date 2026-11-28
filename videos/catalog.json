@@ -1,6 +1,6 @@
 {
   "note": "One row per video. Source of truth for where each video stands; mirrors the Video Catalog node in Dandy (product: Dandy Video Studio). Update when a script is approved, a render is made, narration is recorded or a video is posted. Null means not confirmed yet.",
-  "updated": "2026-11-26",
+  "updated": "2026-11-28",
   "videos": [
     {
       "number": "01",
@@ -326,6 +326,24 @@
         "links": {}
       },
       "notes": "Thanksgiving video (Charlie's idea, Nov 26): fast, informal, pilgrims; feast = project, pilgrims = AI agents, Dandy = the scroll nailed to the wall. He recorded first with his music and reworded the draft, so the words were transcribed and aligned and the scenes cut to his read. First render Nov 26 at final quality, checks pass, about -18 LUFS. Waiting on his notes. Not in Drive."
+    },
+    {
+      "number": "18",
+      "slug": "18-planning",
+      "title": "The Other Side of the Desk",
+      "kind": "general-concept",
+      "look": "Two-corner room (new, no Look node yet)",
+      "script_path": "videos/18-planning/script.md",
+      "renderer_path": "videos/18-planning/room/render_room.py",
+      "duration_s": 39.14,
+      "script_status": "approved",
+      "narration_status": "recorded",
+      "render_status": "preview",
+      "posted": {
+        "platforms": [],
+        "links": {}
+      },
+      "notes": "From Nick's idea (coding changed, planning should too), Jira as a single spoken name-drop. Charlie recorded first (word for word, with music) and asked for a livelier build: a time-lapse of coding through the eras against a planning corner that never changes, whip-pan, split screen, notes falling by noon, gust to Dandy's map. First render Nov 28 at final quality, checks pass, about -18.5 LUFS. Waiting on his notes. Not in Drive."
     }
   ]
 }

@@ -8,7 +8,7 @@
   37.6,
   1.5
  ],
- "note": "Charlie's export 'Blueprint.wav' (Nov 29): narration with his music, 39.12 s. Word times from pocketsphinx forced alignment per speech stretch (voiceover/align_segments.py with segments.txt). Two stretches were set by hand: 'its own copy of the blueprint' (4.7 to 6.95 s, the aligner would not settle under the music; caption follows the script, Charlie to confirm) and the closing line (aligned in a wider window). Speech 0.42 to 35.9 s; music runs on to the end, faded over the last 1.5 s. Export measures -24.3 LUFS, so +6.5 dB.",
+ "note": "Charlie's export 'Blueprint.wav' (Nov 29, second export with the music turned down about 2 dB under his voice; same take and timing as the first): narration with his music, 39.12 s. Word times from pocketsphinx forced alignment per speech stretch (voiceover/align_segments.py with segments.txt). Two stretches were set by hand: 'its own copy of the blueprint' (4.7 to 6.95 s, the aligner would not settle under the music; caption follows the script, Charlie to confirm) and the closing line (aligned in a wider window). Speech 0.42 to 35.9 s; music runs on to the end, faded over the last 1.5 s. Export measures -24.3 LUFS, so +6.5 dB.",
  "lines": [
   [
    0.42,

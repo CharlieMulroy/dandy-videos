@@ -344,6 +344,24 @@
         "links": {}
       },
       "notes": "From Nick's idea (coding changed, planning should too), Jira as a single spoken name-drop. Charlie recorded first (word for word, with music) and asked for a livelier build: a time-lapse of coding through the eras against a planning corner that never changes, whip-pan, split screen, notes falling by noon, gust to Dandy's map. First render Nov 28 at final quality, checks pass, about -18.5 LUFS. Waiting on his notes. Not in Drive."
+    },
+    {
+      "number": "19",
+      "slug": "19-blueprint",
+      "title": "The Blueprint",
+      "kind": "metaphor",
+      "look": "Job Site (new, no Look node yet)",
+      "script_path": "videos/19-blueprint/script.md",
+      "renderer_path": null,
+      "duration_s": null,
+      "script_status": "approved",
+      "narration_status": "pending",
+      "render_status": "none",
+      "posted": {
+        "platforms": [],
+        "links": {}
+      },
+      "notes": "First video for the Nov 28 positioning (businesses first, Dandy as the planning tool built for AI agents). A job site where every crew has its own copy of the blueprint; Dandy is the one live blueprint. Charlie approved the script, the closing line and the building-cutaway look on Nov 28. Target about 35 s. No renderer, render or narration yet. Messaging Rules node in Dandy still reflects the old positioning."
     }
   ]
 }

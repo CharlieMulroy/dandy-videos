@@ -9,10 +9,11 @@ planning tool built for AI agents. No Dandy Man; Dandy named at the turn; end ca
 **Look (new): Job Site.** A tall cutaway of a building going up, drawn for the vertical frame: three floors with a
 crew on each. Warm dusk light; every crew holds its own paper blueprint in classic blueprint blue. The camera
 travels floor to floor. Purple appears only once, as the single live blueprint that replaces the paper copies.
-Renderer: videos/19-blueprint/site/render_site.py (not built yet).
+Renderer: videos/19-blueprint/site/render_site.py.
 
-**Length:** about 35 s, 95 narrated words.
-Status: script approved by Charlie Nov 28 (closing line and cutaway look confirmed). No render, no narration yet.
+**Length:** about 35 s, 95 narrated words (draft cut: 36 s).
+Status: script approved by Charlie Nov 28 (closing line and cutaway look confirmed). Silent preview rendered Nov 28
+to the draft timing below; narration still to record.
 
 ## Narration
 
@@ -30,17 +31,17 @@ Dandy is one live blueprint. Every agent reads it before they build. Every chang
 
 Dandy. The planning tool built for AI agents.
 
-## Scenes (target seconds; recut to Charlie's read once recorded)
+## Scenes (draft seconds in the preview; recut to Charlie's read once recorded)
 
 | Sec | Visual | On-screen text |
 | --- | --- | --- |
-| 0-6 | Wide on the whole site, all three floors, crews working fast. Each crew has its own paper blueprint. | none |
-| 6-11 | Second floor: a wall slides over. Push down to the first floor, where the plumber keeps working from his old copy. | MONDAY |
-| 11-15 | Pipes run straight through the new kitchen. The crews stare. | FRIDAY |
-| 15-19 | The paper blueprints side by side, each slightly different. | none |
-| 19-25 | The crews fade into agent chat windows, each still holding its own copy. | none |
-| 25-32 | The paper copies dissolve into one glowing purple blueprint at the center. The wall moves again and every floor updates at once. | One live plan |
-| 32-35 | End card without Dandy Man. | Dandy |
+| 0-7.8 | Wide on the whole site, all three floors, crews working fast. Each crew has its own paper blueprint. | none |
+| 7.8-11.4 | Second floor: a wall slides over. Push down to the first floor, where the plumber keeps working from his old copy. | MONDAY |
+| 11.4-15 | Pipes run straight through the new kitchen. The crews stare. | FRIDAY |
+| 15-18.8 | The paper blueprints side by side, each slightly different. | none |
+| 18.8-25.6 | The crews fade into agent chat windows, each still holding its own copy. | none |
+| 25.6-32.4 | The paper copies dissolve into one glowing purple blueprint at the center. The wall moves again and every floor updates at once. | One live plan |
+| 32.4-36 | End card without Dandy Man. | Dandy |
 
 ## Accuracy notes
 

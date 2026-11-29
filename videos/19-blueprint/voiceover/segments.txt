@@ -1,0 +1,16 @@
+0.3 1.3 | picture a job site
+1.8 3.0 | every crew is fast
+3.2 4.3 | every crew is good
+4.6 7.0 | and every crew has its own copy of the blueprint
+7.7 9.4 | monday someone moves a wall
+9.9 11.0 | nobody tells the plumber
+11.6 14.0 | by friday the pipes run straight through the new kitchen
+14.7 15.9 | nobody did bad work
+16.4 18.0 | they just built from different plans
+18.5 20.4 | that's a team of ai agents today
+20.9 24.3 | fast skilled and each working from its own version of the plan
+25.2 27.1 | dandy is one live blueprint
+27.6 29.5 | every agent reads it before they build
+30.0 32.5 | every change updates it for everyone
+33.2 33.8 | dandy
+33.9 35.8 | the planning tool built for ai agents

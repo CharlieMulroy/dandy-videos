@@ -11,9 +11,7 @@ merge into one live blueprint (the only purple in the film): beams reach every a
 every floor follows at once.
 
 Metaphor video: its own look, no Dandy Man, Dandy named at the turn, end card without him. Built on
-render/stage.py for captions, sound, the finish pass and the render loop. With no voiceover yet, scene times are
-the draft targets from script.md and the captions are the draft narration; recut to Charlie's read once he
-records (voiceover/site.json, as in 18).
+render/stage.py for captions, sound, the finish pass and the render loop. Timed to Charlie's read (voiceover/site.json, Nov 29); the draft captions stay below as a fallback.
 """
 import argparse
 import functools
@@ -578,15 +576,17 @@ def to_screen(x, y):
     return x * ZW, y * ZW
 
 
-# ---------------------------------------------------------------- timing (draft targets until Charlie records)
+# ---------------------------------------------------------------- timing, set to Charlie's read (voiceover/site.json, Nov 29)
 T = dict(
-    title_out=1.3, own_copy=4.4, glints=(5.0, 5.35, 5.7),
-    monday=7.8, push=8.6, push_end=9.4, sheet_update=9.6, tilt=9.9, tilt_end=10.5, whistle=10.3,
-    friday=11.4, rise=11.9, slab=12.2, burst=12.5, spray=12.6, stare=13.2, puzzled=13.5,
-    plans=15.0, rings=16.7, guide=17.5,
-    agents=18.8, morph=(19.4, 19.7, 20.0), own_version=22.9,
-    live=25.6, lift=25.75, merge=26.5, label=26.6, beams=27.7, reads=28.0, change=29.2, wall=29.6, update=29.9, checks=(30.5, 30.7, 30.9),
-    end=32.4, total=36.0,
+    title_out=1.3, own_copy=4.7, glints=(5.9, 6.2, 6.5),                       # "its own copy of the blueprint"
+    monday=7.6, push=8.75, push_end=9.5, sheet_update=9.6,                     # the wall moves on "moves a wall"
+    tilt=9.85, tilt_end=10.45, whistle=10.4,                                   # down to the plumber on "nobody tells"
+    friday=11.4, rise=12.2, slab=12.7, burst=13.2, spray=13.3, stare=13.75, puzzled=14.0,   # bursts on "through"
+    plans=14.6, rings=17.1, guide=17.8,                                        # rings on "different plans"
+    agents=18.5, morph=(19.3, 19.6, 19.9), own_version=22.9,                   # crews turn on "AI agents"
+    live=25.0, lift=25.25, merge=26.0, label=26.3, beams=27.6, reads=28.3,     # "one live blueprint", "every agent reads"
+    change=30.3, wall=30.6, update=30.9, checks=(31.5, 31.7, 31.9),            # "every change updates it"
+    end=33.0, total=39.12,                                                     # music runs on under the end card
 )
 CUTS = [("site", 0.0), ("monday", T["monday"]), ("friday", T["friday"]), ("plans", T["plans"]), ("agents", T["agents"]),
         ("live", T["live"]), ("end", T["end"])]

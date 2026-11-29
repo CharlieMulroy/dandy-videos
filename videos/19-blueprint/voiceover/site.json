@@ -1,0 +1,596 @@
+{
+ "file": "videos/19-blueprint/voiceover/charlie-with-music.wav",
+ "mixed": true,
+ "offset_s": 0.0,
+ "voice_db": 6.5,
+ "bed_db": -14,
+ "fade_out": [
+  37.6,
+  1.5
+ ],
+ "note": "Charlie's export 'Blueprint.wav' (Nov 29): narration with his music, 39.12 s. Word times from pocketsphinx forced alignment per speech stretch (voiceover/align_segments.py with segments.txt). Two stretches were set by hand: 'its own copy of the blueprint' (4.7 to 6.95 s, the aligner would not settle under the music; caption follows the script, Charlie to confirm) and the closing line (aligned in a wider window). Speech 0.42 to 35.9 s; music runs on to the end, faded over the last 1.5 s. Export measures -24.3 LUFS, so +6.5 dB.",
+ "lines": [
+  [
+   0.42,
+   1.29,
+   "Picture a job site."
+  ],
+  [
+   1.91,
+   2.99,
+   "Every crew is fast."
+  ],
+  [
+   3.33,
+   4.29,
+   "Every crew is good."
+  ],
+  [
+   4.71,
+   6.3,
+   "And every crew has its own copy"
+  ],
+  [
+   6.3,
+   6.95,
+   "of the blueprint."
+  ],
+  [
+   7.83,
+   9.39,
+   "Monday, someone moves a wall."
+  ],
+  [
+   10.04,
+   10.99,
+   "Nobody tells the plumber."
+  ],
+  [
+   11.6,
+   13.2,
+   "By Friday, the pipes run straight"
+  ],
+  [
+   13.2,
+   13.99,
+   "through the new kitchen."
+  ],
+  [
+   14.86,
+   15.89,
+   "Nobody did bad work."
+  ],
+  [
+   16.5,
+   17.99,
+   "They just built from different plans."
+  ],
+  [
+   18.75,
+   20.39,
+   "That's a team of AI agents today."
+  ],
+  [
+   20.9,
+   22.75,
+   "Fast, skilled, and each working"
+  ],
+  [
+   22.75,
+   24.29,
+   "from its own version of the plan."
+  ],
+  [
+   25.27,
+   27.09,
+   "Dandy is one live blueprint."
+  ],
+  [
+   27.77,
+   28.77,
+   "Every agent reads it"
+  ],
+  [
+   28.77,
+   29.49,
+   "before they build."
+  ],
+  [
+   30.0,
+   32.29,
+   "Every change updates it for everyone."
+  ],
+  [
+   33.29,
+   33.57,
+   "Dandy."
+  ],
+  [
+   34.05,
+   35.92,
+   "The planning tool built for AI agents."
+  ]
+ ],
+ "words": [
+  {
+   "word": "picture",
+   "start": 0.42,
+   "end": 0.76
+  },
+  {
+   "word": "a",
+   "start": 0.76,
+   "end": 0.79
+  },
+  {
+   "word": "job",
+   "start": 0.79,
+   "end": 1.08
+  },
+  {
+   "word": "site",
+   "start": 1.08,
+   "end": 1.29
+  },
+  {
+   "word": "every",
+   "start": 1.91,
+   "end": 2.17
+  },
+  {
+   "word": "crew",
+   "start": 2.17,
+   "end": 2.46
+  },
+  {
+   "word": "is",
+   "start": 2.46,
+   "end": 2.59
+  },
+  {
+   "word": "fast",
+   "start": 2.59,
+   "end": 2.99
+  },
+  {
+   "word": "every",
+   "start": 3.33,
+   "end": 3.62
+  },
+  {
+   "word": "crew",
+   "start": 3.62,
+   "end": 3.91
+  },
+  {
+   "word": "is",
+   "start": 3.91,
+   "end": 4.03
+  },
+  {
+   "word": "good",
+   "start": 4.03,
+   "end": 4.29
+  },
+  {
+   "word": "and",
+   "start": 4.71,
+   "end": 4.82
+  },
+  {
+   "word": "every",
+   "start": 4.82,
+   "end": 5.06
+  },
+  {
+   "word": "crew",
+   "start": 5.06,
+   "end": 5.53
+  },
+  {
+   "word": "has",
+   "start": 5.53,
+   "end": 5.71
+  },
+  {
+   "word": "its",
+   "start": 5.71,
+   "end": 5.88
+  },
+  {
+   "word": "own",
+   "start": 5.88,
+   "end": 5.99
+  },
+  {
+   "word": "copy",
+   "start": 5.99,
+   "end": 6.3
+  },
+  {
+   "word": "of",
+   "start": 6.3,
+   "end": 6.4
+  },
+  {
+   "word": "the",
+   "start": 6.4,
+   "end": 6.5
+  },
+  {
+   "word": "blueprint",
+   "start": 6.5,
+   "end": 6.95
+  },
+  {
+   "word": "monday",
+   "start": 7.83,
+   "end": 8.2
+  },
+  {
+   "word": "someone",
+   "start": 8.5,
+   "end": 8.88
+  },
+  {
+   "word": "moves",
+   "start": 8.88,
+   "end": 9.16
+  },
+  {
+   "word": "a",
+   "start": 9.16,
+   "end": 9.19
+  },
+  {
+   "word": "wall",
+   "start": 9.19,
+   "end": 9.39
+  },
+  {
+   "word": "nobody",
+   "start": 10.04,
+   "end": 10.32
+  },
+  {
+   "word": "tells",
+   "start": 10.32,
+   "end": 10.69
+  },
+  {
+   "word": "the",
+   "start": 10.69,
+   "end": 10.75
+  },
+  {
+   "word": "plumber",
+   "start": 10.75,
+   "end": 10.99
+  },
+  {
+   "word": "by",
+   "start": 11.6,
+   "end": 11.78
+  },
+  {
+   "word": "friday",
+   "start": 11.78,
+   "end": 12.25
+  },
+  {
+   "word": "the",
+   "start": 12.25,
+   "end": 12.37
+  },
+  {
+   "word": "pipes",
+   "start": 12.37,
+   "end": 12.66
+  },
+  {
+   "word": "run",
+   "start": 12.66,
+   "end": 12.87
+  },
+  {
+   "word": "straight",
+   "start": 12.87,
+   "end": 13.2
+  },
+  {
+   "word": "through",
+   "start": 13.2,
+   "end": 13.42
+  },
+  {
+   "word": "the",
+   "start": 13.42,
+   "end": 13.55
+  },
+  {
+   "word": "new",
+   "start": 13.55,
+   "end": 13.68
+  },
+  {
+   "word": "kitchen",
+   "start": 13.68,
+   "end": 13.99
+  },
+  {
+   "word": "nobody",
+   "start": 14.86,
+   "end": 15.21
+  },
+  {
+   "word": "did",
+   "start": 15.21,
+   "end": 15.45
+  },
+  {
+   "word": "bad",
+   "start": 15.45,
+   "end": 15.71
+  },
+  {
+   "word": "work",
+   "start": 15.71,
+   "end": 15.89
+  },
+  {
+   "word": "they",
+   "start": 16.5,
+   "end": 16.6
+  },
+  {
+   "word": "just",
+   "start": 16.6,
+   "end": 16.78
+  },
+  {
+   "word": "built",
+   "start": 16.78,
+   "end": 17.01
+  },
+  {
+   "word": "from",
+   "start": 17.01,
+   "end": 17.18
+  },
+  {
+   "word": "different",
+   "start": 17.18,
+   "end": 17.57
+  },
+  {
+   "word": "plans",
+   "start": 17.57,
+   "end": 17.99
+  },
+  {
+   "word": "that's",
+   "start": 18.75,
+   "end": 18.96
+  },
+  {
+   "word": "a",
+   "start": 18.96,
+   "end": 19.01
+  },
+  {
+   "word": "team",
+   "start": 19.01,
+   "end": 19.22
+  },
+  {
+   "word": "of",
+   "start": 19.22,
+   "end": 19.41
+  },
+  {
+   "word": "ai",
+   "start": 19.41,
+   "end": 19.63
+  },
+  {
+   "word": "agents",
+   "start": 19.63,
+   "end": 20.04
+  },
+  {
+   "word": "today",
+   "start": 20.04,
+   "end": 20.39
+  },
+  {
+   "word": "fast",
+   "start": 20.9,
+   "end": 21.49
+  },
+  {
+   "word": "skilled",
+   "start": 21.49,
+   "end": 22.15
+  },
+  {
+   "word": "and",
+   "start": 22.15,
+   "end": 22.24
+  },
+  {
+   "word": "each",
+   "start": 22.24,
+   "end": 22.41
+  },
+  {
+   "word": "working",
+   "start": 22.41,
+   "end": 22.75
+  },
+  {
+   "word": "from",
+   "start": 22.75,
+   "end": 22.93
+  },
+  {
+   "word": "its",
+   "start": 22.93,
+   "end": 23.12
+  },
+  {
+   "word": "own",
+   "start": 23.12,
+   "end": 23.3
+  },
+  {
+   "word": "version",
+   "start": 23.3,
+   "end": 23.7
+  },
+  {
+   "word": "of",
+   "start": 23.7,
+   "end": 23.95
+  },
+  {
+   "word": "the",
+   "start": 23.95,
+   "end": 24.01
+  },
+  {
+   "word": "plan",
+   "start": 24.01,
+   "end": 24.29
+  },
+  {
+   "word": "dandy",
+   "start": 25.27,
+   "end": 25.8
+  },
+  {
+   "word": "is",
+   "start": 25.9,
+   "end": 26.02
+  },
+  {
+   "word": "one",
+   "start": 26.02,
+   "end": 26.31
+  },
+  {
+   "word": "live",
+   "start": 26.31,
+   "end": 26.68
+  },
+  {
+   "word": "blueprint",
+   "start": 26.68,
+   "end": 27.09
+  },
+  {
+   "word": "every",
+   "start": 27.77,
+   "end": 28.03
+  },
+  {
+   "word": "agent",
+   "start": 28.03,
+   "end": 28.33
+  },
+  {
+   "word": "reads",
+   "start": 28.33,
+   "end": 28.55
+  },
+  {
+   "word": "it",
+   "start": 28.55,
+   "end": 28.77
+  },
+  {
+   "word": "before",
+   "start": 28.77,
+   "end": 29.04
+  },
+  {
+   "word": "they",
+   "start": 29.04,
+   "end": 29.17
+  },
+  {
+   "word": "build",
+   "start": 29.17,
+   "end": 29.49
+  },
+  {
+   "word": "every",
+   "start": 30.0,
+   "end": 30.32
+  },
+  {
+   "word": "change",
+   "start": 30.32,
+   "end": 30.79
+  },
+  {
+   "word": "updates",
+   "start": 30.88,
+   "end": 31.37
+  },
+  {
+   "word": "it",
+   "start": 31.37,
+   "end": 31.51
+  },
+  {
+   "word": "for",
+   "start": 31.7,
+   "end": 31.88
+  },
+  {
+   "word": "everyone",
+   "start": 31.88,
+   "end": 32.29
+  },
+  {
+   "word": "dandy",
+   "start": 33.29,
+   "end": 33.57
+  },
+  {
+   "word": "the",
+   "start": 34.05,
+   "end": 34.12
+  },
+  {
+   "word": "planning",
+   "start": 34.12,
+   "end": 34.48
+  },
+  {
+   "word": "tool",
+   "start": 34.48,
+   "end": 34.71
+  },
+  {
+   "word": "built",
+   "start": 34.71,
+   "end": 35.14
+  },
+  {
+   "word": "for",
+   "start": 35.14,
+   "end": 35.33
+  },
+  {
+   "word": "ai",
+   "start": 35.33,
+   "end": 35.57
+  },
+  {
+   "word": "agents",
+   "start": 35.57,
+   "end": 35.92
+  }
+ ]
+}

@@ -52,6 +52,4 @@ Dandy. The planning tool built for AI agents.
 ## Messaging check
 
 - Leads with the problem, one idea, plain short sentences, no long dashes, no banned phrases.
-- "The planning tool built for AI agents" goes against the current Messaging Rules node (no project management
-  tool framing; audience listed as individual builders). This is deliberate: the founders changed positioning on
-  Nov 28. The Messaging Rules node still needs updating to match.
+- "The planning tool built for AI agents" follows the Nov 28 positioning, now in the Messaging Rules node.

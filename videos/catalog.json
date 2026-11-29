@@ -344,6 +344,24 @@
         "links": {}
       },
       "notes": "From Nick's idea (coding changed, planning should too), Jira as a single spoken name-drop. Charlie recorded first (word for word, with music) and asked for a livelier build: a time-lapse of coding through the eras against a planning corner that never changes, whip-pan, split screen, notes falling by noon, gust to Dandy's map. First render Nov 28 at final quality, checks pass, about -18.5 LUFS. Waiting on his notes. Not in Drive."
+    },
+    {
+      "number": "20",
+      "slug": "20-ad-plan",
+      "title": "Who's Keeping the Plan? (paid ad)",
+      "kind": "ad",
+      "look": "Ad Stage (new, no Look node yet)",
+      "script_path": "videos/20-ad-plan/script.md",
+      "renderer_path": "videos/20-ad-plan/ad/render_ad.py",
+      "duration_s": 29.5,
+      "script_status": "draft",
+      "narration_status": "pending",
+      "render_status": "preview",
+      "posted": {
+        "platforms": [],
+        "links": {}
+      },
+      "notes": "First paid ad (Nov 28), likely for LinkedIn: straight pitch to business owners and team leads, no metaphor, no Dandy Man, CTA Book a demo. Renders square 1080x1080 and vertical from one spec. Silent preview Nov 28 with draft timing and captions, checks pass on both canvases. Charlie records the narration next. Site needs a Book a demo path before the ad runs. Not in Drive."
     }
   ]
 }

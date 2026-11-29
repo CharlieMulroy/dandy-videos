@@ -34,6 +34,13 @@
         "linkedin",
         "youtube"
       ]
+    },
+    "square": {
+      "w": 1080,
+      "h": 1080,
+      "platforms": [
+        "linkedin ads"
+      ]
     }
   },
   "type": {
@@ -83,8 +90,8 @@
   },
   "copy_rules": {
     "banned_characters": [
-      "\u2014",
-      "\u2013"
+      "—",
+      "–"
     ],
     "banned_phrases": [
       "project management tool",
@@ -100,6 +107,10 @@
     "end_card_lines": [
       "dandylabs.dev",
       "14-day free trial"
+    ],
+    "end_card_lines_ad": [
+      "dandylabs.dev",
+      "Book a demo"
     ]
   },
   "cast": {

@@ -54,6 +54,5 @@ Book a demo at dandylabs.dev.
 ## Messaging check
 
 - Leads with the problem, one idea, short plain sentences, no long dashes, no banned phrases.
-- "The planning tool built for AI agents" follows the Nov 28 positioning; the Messaging Rules node in Dandy still
-  says otherwise and needs updating.
+- "The planning tool built for AI agents" follows the Nov 28 positioning, now in the Messaging Rules node.
 - CTA is a demo, not the trial; the site needs a clear "Book a demo" path before the ad runs.

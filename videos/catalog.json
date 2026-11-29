@@ -356,12 +356,13 @@
       "duration_s": 39.12,
       "script_status": "approved",
       "narration_status": "recorded",
-      "render_status": "preview",
+      "render_status": "final",
       "posted": {
         "platforms": [],
         "links": {}
       },
-      "notes": "First video for the Nov 28 positioning (businesses first, Dandy as the planning tool built for AI agents). A job site where every crew has its own copy of the blueprint; Dandy is the one live blueprint. Charlie recorded the narration with his music Nov 29 (39.1 s); the cut and captions follow his read, with the end card held under the music. Narrated review cut rendered Nov 29, checks pass. Caption 'its own copy of the blueprint' follows the script; Charlie to confirm the wording. Final render and Drive upload once he signs off."
+      "notes": "First video for the Nov 28 positioning (businesses first, Dandy as the planning tool built for AI agents). A job site where every crew has its own copy of the blueprint; Dandy is the one live blueprint. Narrated by Charlie with his music (second export, music lower), 39.1 s, cut to his read; caption wording confirmed. Final render Nov 29, checks pass. Thumbnail is in the Drive folder 'Dandy videos'; the Drive connector would not take the video file, so Charlie got the final (8 Mbps copy) in chat to add to Drive himself. Not yet posted.",
+      "drive_link": null
     }
   ]
 }

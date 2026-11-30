@@ -39,8 +39,8 @@ Dandy. The planning tool built for AI agents.
 
 | Sec | Visual | On-screen phrase |
 | --- | --- | --- |
-| 0-5.6 | A white ticket alone: title, empty description, "Due Friday". | Plans were always thin. |
-| 5.6-12.4 | A cursor types "Build the" and stops. The due date turns to "Overdue". | Nobody wanted to write the detail. |
+| 0-5.6 | Opening hook: dozens of near-empty tickets slide in and pile up, then blow away to leave one. Its cursor types "TODO: add details later". | Plans were always thin. |
+| 5.6-12.4 | The cursor blinks; the due date turns to "Overdue". | Nobody wanted to write the detail. |
 | 12.4-14.8 | The ticket docks at the top and dims. An empty Dandy piece appears below with an agent window. | AI agents don't mind. |
 | 14.8-23 | The piece gets its title. A database plugs in; column names fly up into Inputs. | Built on your real data. |
 | 23-28.4 | The agent writes Outputs, what the piece feeds, and "3 checks passing". | Agents write the detail. |

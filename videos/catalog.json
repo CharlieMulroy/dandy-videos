@@ -374,12 +374,12 @@
       "duration_s": 41.55,
       "script_status": "approved",
       "narration_status": "recorded",
-      "render_status": "preview",
+      "render_status": "final",
       "posted": {
         "platforms": [],
         "links": {}
       },
-      "notes": "How planning with Dandy differs from traditional planning: agents write the detail people never would and ground it in real data sources. No Dandy Man, clean ad look, vertical only for now. Opens tight on a ticket's description field typing 'TODO: add details later' (Charlie chose typing only). Charlie recorded the narration with his music Nov 29 (second export, a new take, 41.6 s, as scripted; the first export's audio was bad); cut and captions follow his read. Nick confirmed the data-sources line. Narrated review cut Nov 29, checks pass. Final render and posting once Charlie signs off. Branch builds on video-20-ad."
+      "notes": "How planning with Dandy differs from traditional planning: agents write the detail people never would and ground it in real data sources. No Dandy Man, clean ad look, vertical only for now. Opens tight on a ticket's description field typing 'TODO: add details later' (Charlie chose typing only). Charlie recorded the narration with his music Nov 29 (second export, a new take, 41.6 s, as scripted; the first export's audio was bad); cut and captions follow his read. Nick confirmed the data-sources line. Final render Nov 29, checks pass. Charlie got the final (8 Mbps copy) in chat to add to Drive himself; a cover frame with the TODO line typed is in the Drive folder. Not yet posted. Branch builds on video-20-ad."
     }
   ]
 }

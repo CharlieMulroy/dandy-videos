@@ -52,22 +52,22 @@ def mono(size):
 
 # ---------------------------------------------------------------- timing, set to Charlie's read (voiceover/detail.json, Nov 29)
 T = dict(
-    type=0.45, pull=2.3, overdue=9.5, dock=11.1,                               # overdue on "nobody had time"
-    card=11.4, agent=11.9, title=13.9,                                         # "AI agents"; title on "your agents write the plan"
-    db=15.9, in_label=16.4, inputs=(16.6, 17.0, 17.4),                         # "they connect to your real data sources"
-    in_pulse=23.2, outputs=(24.05, 24.35, 24.65), feeds=(25.3, 25.6), checks=26.0,   # takes in / produces / depends on
-    rename=27.0, rename_land=27.8, stamp=27.4, feeds_pulse=28.1, recheck=28.4,       # lands on "they update it"
-    compare=28.8, end=33.3, total=40.12,                                       # music runs on under the end card
+    type=0.45, pull=2.3, overdue=9.6, dock=11.15,                              # overdue on "nobody had time"
+    card=11.45, agent=11.95, title=14.3,                                       # "AI agents"; title on "your agents write the plan"
+    db=16.5, in_label=17.0, inputs=(17.1, 17.5, 17.9),                         # "they connect to your real data sources"
+    in_pulse=23.9, outputs=(24.95, 25.25, 25.55), feeds=(26.2, 26.5), checks=26.9,   # takes in / produces / depends on
+    rename=28.55, rename_land=29.35, stamp=28.9, feeds_pulse=29.7, recheck=30.0,     # lands on "they update it"
+    compare=30.4, end=35.0, total=41.55,                                       # music runs on under the end card
 )
-CUTS = [("thin", 0.0), ("why", 5.3), ("turn", 11.1), ("data", 13.4), ("detail", 22.0), ("change", 26.3), ("compare", 28.8), ("end", T["end"])]
+CUTS = [("thin", 0.0), ("why", 5.5), ("turn", 11.15), ("data", 13.7), ("detail", 22.6), ("change", 27.3), ("compare", 30.4), ("end", T["end"])]
 PHRASES = [  # text, scene, in, out
-    ("Plans were|always thin.", "thin", -1.0, 5.1),
-    ("Nobody wanted|to write the detail.", "why", 5.4, 10.9),
-    ("AI agents|don't mind.", "turn", 11.2, 13.2),
-    ("Built on|your real data.", "data", 13.5, 21.8),
-    ("Agents write|the detail.", "detail", 22.1, 26.1),
-    ("Always|current.", "change", 26.4, 28.6),
-    ("More detail.|More care.", "compare", 28.9, 33.1),
+    ("Plans were|always thin.", "thin", -1.0, 5.3),
+    ("Nobody wanted|to write the detail.", "why", 5.6, 10.9),
+    ("AI agents|don't mind.", "turn", 11.25, 13.4),
+    ("Built on|your real data.", "data", 13.8, 22.2),
+    ("Agents write|the detail.", "detail", 22.7, 27.1),
+    ("Always|current.", "change", 27.4, 30.2),
+    ("More detail.|More care.", "compare", 30.5, 34.8),
 ]
 DRAFT_CAPTIONS = [
     (0.4, 2.6, "Software plans have always been thin."), (2.7, 5.4, "A title, a sentence, maybe a due date."),

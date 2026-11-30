@@ -14,7 +14,7 @@ database plugged in underneath. Key phrase on screen for every beat. Renderer: v
 **Length:** about 41 s at a steady read, roughly 110 words. Charlie records; the cut follows his read
 (voiceover/detail.json).
 
-Status: Charlie recorded the narration as scripted with his music Nov 29 (40.1 s); the cut follows his read.
+Status: Charlie recorded the narration as scripted with his music Nov 29 (second export, 41.6 s); the cut follows his read.
 Scene seconds below are the draft targets; the live timing is in the renderer and voiceover/detail.json.
 
 ## Narration

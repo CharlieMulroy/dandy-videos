@@ -371,7 +371,7 @@
       "look": "Ad Stage (ticket vs Dandy piece)",
       "script_path": "videos/21-detail/script.md",
       "renderer_path": "videos/21-detail/ad/render_detail.py",
-      "duration_s": 40.12,
+      "duration_s": 41.55,
       "script_status": "approved",
       "narration_status": "recorded",
       "render_status": "preview",
@@ -379,7 +379,7 @@
         "platforms": [],
         "links": {}
       },
-      "notes": "How planning with Dandy differs from traditional planning: agents write the detail people never would and ground it in real data sources. No Dandy Man, clean ad look, vertical only for now. Opens tight on a ticket's description field typing 'TODO: add details later' (Charlie chose typing only). Charlie recorded the narration with his music Nov 29 (40.1 s, as scripted); cut and captions follow his read. Nick confirmed the data-sources line. Narrated review cut Nov 29, checks pass. Final render and posting once Charlie signs off. Branch builds on video-20-ad."
+      "notes": "How planning with Dandy differs from traditional planning: agents write the detail people never would and ground it in real data sources. No Dandy Man, clean ad look, vertical only for now. Opens tight on a ticket's description field typing 'TODO: add details later' (Charlie chose typing only). Charlie recorded the narration with his music Nov 29 (second export, a new take, 41.6 s, as scripted; the first export's audio was bad); cut and captions follow his read. Nick confirmed the data-sources line. Narrated review cut Nov 29, checks pass. Final render and posting once Charlie signs off. Branch builds on video-20-ad."
     }
   ]
 }

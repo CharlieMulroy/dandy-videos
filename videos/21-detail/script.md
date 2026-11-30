@@ -14,8 +14,8 @@ database plugged in underneath. Key phrase on screen for every beat. Renderer: v
 **Length:** about 41 s at a steady read, roughly 110 words. Charlie records; the cut follows his read
 (voiceover/detail.json).
 
-Status: draft script, visuals approved in outline by Charlie Nov 29 (no Dandy Man, professional and clean,
-ticket versus Dandy piece). Silent preview rendered Nov 29.
+Status: Charlie recorded the narration as scripted with his music Nov 29 (40.1 s); the cut follows his read.
+Scene seconds below are the draft targets; the live timing is in the renderer and voiceover/detail.json.
 
 ## Narration
 
@@ -51,7 +51,7 @@ Dandy. The planning tool built for AI agents.
 ## Accuracy notes
 
 - "Connect to your real data sources": Dandy registers a source and reads its structure (tables, columns), not
-  the rows. Nick to confirm the line.
+  the rows. Nick confirmed the line (Nov 29).
 - Sample names (customers table, customer_id, plan, signup_date) are illustrative. The ticket is generic and not
   styled after any product; no competitor named.
 - No speed, cost or token claims.

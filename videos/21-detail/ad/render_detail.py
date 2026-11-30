@@ -9,7 +9,7 @@ its checks. A column is renamed in the database and the piece updates itself whi
 "Edited 3 weeks ago" stamp. Ends on the two held together, then the ad end card.
 
 Reuses the Ad Stage pieces from videos/20-ad-plan/ad/render_ad.py (phrases, captions, agent window, end card).
-Scene times are draft targets until Charlie records (voiceover/detail.json: file, offset_s, lines, as in 19).
+Timed to Charlie's read (voiceover/detail.json, Nov 29); the draft captions stay below as a fallback.
 """
 import argparse
 import json
@@ -50,24 +50,24 @@ def mono(size):
     return _mono[size]
 
 
-# ---------------------------------------------------------------- timing (draft targets until Charlie records)
+# ---------------------------------------------------------------- timing, set to Charlie's read (voiceover/detail.json, Nov 29)
 T = dict(
-    type=0.45, pull=2.3, overdue=9.9, dock=12.4,
-    card=12.7, agent=13.3, title=15.2,
-    db=17.1, in_label=17.8, inputs=(18.0, 18.45, 18.9),
-    in_pulse=23.4, outputs=(25.5, 25.85, 26.2), feeds=(26.9, 27.25), checks=27.8,
-    rename=29.0, rename_land=29.8, stamp=29.4, feeds_pulse=30.1, recheck=30.5,
-    compare=31.6, end=36.6, total=41.0,
+    type=0.45, pull=2.3, overdue=9.5, dock=11.1,                               # overdue on "nobody had time"
+    card=11.4, agent=11.9, title=13.9,                                         # "AI agents"; title on "your agents write the plan"
+    db=15.9, in_label=16.4, inputs=(16.6, 17.0, 17.4),                         # "they connect to your real data sources"
+    in_pulse=23.2, outputs=(24.05, 24.35, 24.65), feeds=(25.3, 25.6), checks=26.0,   # takes in / produces / depends on
+    rename=27.0, rename_land=27.8, stamp=27.4, feeds_pulse=28.1, recheck=28.4,       # lands on "they update it"
+    compare=28.8, end=33.3, total=40.12,                                       # music runs on under the end card
 )
-CUTS = [("thin", 0.0), ("why", 5.6), ("turn", 12.4), ("data", 14.8), ("detail", 23.0), ("change", 28.4), ("compare", 31.6), ("end", T["end"])]
+CUTS = [("thin", 0.0), ("why", 5.3), ("turn", 11.1), ("data", 13.4), ("detail", 22.0), ("change", 26.3), ("compare", 28.8), ("end", T["end"])]
 PHRASES = [  # text, scene, in, out
-    ("Plans were|always thin.", "thin", -1.0, 5.4),
-    ("Nobody wanted|to write the detail.", "why", 5.7, 12.2),
-    ("AI agents|don't mind.", "turn", 12.5, 14.6),
-    ("Built on|your real data.", "data", 14.9, 22.8),
-    ("Agents write|the detail.", "detail", 23.1, 28.2),
-    ("Always|current.", "change", 28.5, 31.4),
-    ("More detail.|More care.", "compare", 31.7, 36.4),
+    ("Plans were|always thin.", "thin", -1.0, 5.1),
+    ("Nobody wanted|to write the detail.", "why", 5.4, 10.9),
+    ("AI agents|don't mind.", "turn", 11.2, 13.2),
+    ("Built on|your real data.", "data", 13.5, 21.8),
+    ("Agents write|the detail.", "detail", 22.1, 26.1),
+    ("Always|current.", "change", 26.4, 28.6),
+    ("More detail.|More care.", "compare", 28.9, 33.1),
 ]
 DRAFT_CAPTIONS = [
     (0.4, 2.6, "Software plans have always been thin."), (2.7, 5.4, "A title, a sentence, maybe a due date."),
@@ -384,7 +384,7 @@ def render(stills=False, final=False):
         return False
     tmp = tempfile.mkdtemp(prefix="dandy-detail-")
     n = int(round(total * FPS))
-    picks = {int(t * FPS) for t in (0, 1.2, 2.2, 2.7, 3.4, 7.4, 10.5, 13.6, 16.5, 18.7, 21.5, 24, 26.4, 28, 29.6, 30.6, 34, 38.5)}
+    picks = {int(t * FPS) for t in (0, 2.2, 3.4, 9.8, 12.4, 14.6, 17.2, 20, 23.4, 24.6, 26.1, 27.6, 28.5, 31, 35)}
     last = None
     for i in range(n):
         if stills and i not in picks:

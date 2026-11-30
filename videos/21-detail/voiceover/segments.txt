@@ -1,0 +1,19 @@
+0.9 2.6 | software plans have always been thin
+2.7 3.45 | a title
+3.4 5.1 | a sentence maybe a due date
+5.3 7.3 | not because the details didn't matter
+7.3 8.85 | because nobody wanted to write them
+8.75 11.1 | and nobody had time to keep them current
+11.15 13.2 | ai agents don't have that problem
+13.4 15.4 | with dandy your agents write the plan
+15.7 17.7 | they connect to your real data sources
+17.6 20.0 | so the plan is built on what actually exists
+20.1 22.1 | not what someone remembered
+22.0 24.05 | they record what every piece takes in
+24.05 25.1 | what it produces
+24.9 26.45 | and what depends on it
+26.35 28.7 | and when something changes they update it
+28.75 30.9 | the detail no person would ever write
+30.95 33.1 | kept current by the ones doing the work
+33.3 34.1 | dandy
+34.0 36.4 | the planning tool built for ai agents

@@ -1,6 +1,6 @@
 {
   "note": "One row per video. Source of truth for where each video stands; mirrors the Video Catalog node in Dandy (product: Dandy Video Studio). Update when a script is approved, a render is made, narration is recorded or a video is posted. Null means not confirmed yet.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "videos": [
     {
       "number": "01",
@@ -362,6 +362,24 @@
         "links": {}
       },
       "notes": "First paid ad (Nov 28), likely for LinkedIn: straight pitch to business owners and team leads, no metaphor, no Dandy Man, CTA Book a demo. Renders square 1080x1080 and vertical from one spec. Silent preview Nov 28 with draft timing and captions, checks pass on both canvases. Charlie records the narration next. Site needs a Book a demo path before the ad runs. Not in Drive."
+    },
+    {
+      "number": "21",
+      "slug": "21-detail",
+      "title": "The Plan Nobody Wanted to Write",
+      "kind": "ad",
+      "look": "Ad Stage (ticket vs Dandy piece)",
+      "script_path": "videos/21-detail/script.md",
+      "renderer_path": "videos/21-detail/ad/render_detail.py",
+      "duration_s": 41.0,
+      "script_status": "draft",
+      "narration_status": "pending",
+      "render_status": "preview",
+      "posted": {
+        "platforms": [],
+        "links": {}
+      },
+      "notes": "How planning with Dandy differs from traditional planning: agents write the detail people never would and ground it in real data sources. No Dandy Man, clean ad look, vertical only for now. Silent preview Nov 29 with draft timing and captions, checks pass. Waiting on Charlie's notes and narration. Nick to confirm the data-sources line. Branch builds on video-20-ad."
     }
   ]
 }

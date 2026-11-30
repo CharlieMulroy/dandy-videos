@@ -2,8 +2,8 @@
 
 Usage:  python3 videos/21-detail/ad/render_detail.py [--stills] [--final]
 
-A clean product pitch, no mascot. It opens on a backlog avalanche: dozens of near-empty tickets slide in and pile
-up, then blow away to leave one. Its cursor types "TODO: add details later" and the due date goes overdue. It sits alone, then docks at the top while the same task appears below as a Dandy piece. An agent and a database plug
+A clean product pitch, no mascot. It opens tight on a ticket's empty description field: the cursor types
+"TODO: add details later", the camera pulls back to show the whole ticket, and the due date goes overdue. It sits alone, then docks at the top while the same task appears below as a Dandy piece. An agent and a database plug
 in underneath: real column names fly up from the database into Inputs, the agent writes Outputs, what it feeds and
 its checks. A column is renamed in the database and the piece updates itself while the ticket gathers an
 "Edited 3 weeks ago" stamp. Ends on the two held together, then the ad end card.
@@ -52,7 +52,7 @@ def mono(size):
 
 # ---------------------------------------------------------------- timing (draft targets until Charlie records)
 T = dict(
-    blow=1.75, one=1.95, type=3.0, overdue=9.9, dock=12.4,
+    type=0.45, pull=2.3, overdue=9.9, dock=12.4,
     card=12.7, agent=13.3, title=15.2,
     db=17.1, in_label=17.8, inputs=(18.0, 18.45, 18.9),
     in_pulse=23.4, outputs=(25.5, 25.85, 26.2), feeds=(26.9, 27.25), checks=27.8,
@@ -90,33 +90,49 @@ TK_W, TK_H = 860, 300
 TK_SOLO, TK_DOCK = (540, 900, 1.0), (540, 625, 0.7)
 
 
+TK_K = 2.2          # the ticket is drawn at its close-up size and shrunk from there
+TK_FOCUS = (250, 152)   # the description field, in ticket coordinates
+CPS = 14
+
+
 def ticket_sprite(tg):
-    im = Image.new("RGBA", (TK_W, TK_H), (0, 0, 0, 0))
+    k = TK_K
+    im = Image.new("RGBA", (int(TK_W * k), int(TK_H * k)), (0, 0, 0, 0))
     d = ImageDraw.Draw(im, "RGBA")
-    d.rounded_rectangle((0, 0, TK_W - 1, TK_H - 1), radius=24, fill=(246, 246, 250, 255))
-    d.text((36, 24), "TASK 142", font=A.font("SemiBold", 24), fill=(140, 144, 160))
-    d.text((36, 60), TITLE, font=A.font("Bold", 46), fill=(34, 36, 48))
-    f = A.font("Medium", 32)
-    txt = TODO[:int(clamp((tg - T["type"]) * 10, 0, len(TODO)))]
-    d.text((36, 134), txt, font=f, fill=(110, 114, 130))
-    if T["one"] + 0.3 < tg < T["dock"] and (int(tg * 2.5) % 2 == 0 or T["type"] < tg < T["type"] + len(TODO) / 10):
-        cx = 36 + f.getlength(txt) + 4
-        d.rectangle((cx, 136, cx + 3, 170), fill=(60, 64, 80))
-    d.rounded_rectangle((36, 190, 520, 200), radius=5, fill=(230, 232, 240))
-    d.ellipse((36, 236, 80, 280), fill=(196, 200, 214))
+
+    def b(*v):
+        return tuple(x * k for x in v)
+
+    d.rounded_rectangle(b(0, 0, TK_W - 1, TK_H - 1), radius=24 * k, fill=(246, 246, 250, 255))
+    d.text(b(36, 24), "TASK 142", font=A.font("SemiBold", 24 * k), fill=(140, 144, 160))
+    d.text(b(36, 60), TITLE, font=A.font("Bold", 46 * k), fill=(34, 36, 48))
+    f = A.font("Medium", 32 * k)
+    typing = T["type"] < tg < T["type"] + len(TODO) / CPS
+    txt = TODO[:int(clamp((tg - T["type"]) * CPS, 0, len(TODO)))]
+    d.text(b(36, 134), txt, font=f, fill=(110, 114, 130))
+    if tg < T["dock"] and (typing or int(tg * 2.5) % 2 == 0):
+        cx = 36 * k + f.getlength(txt) + 4 * k
+        d.rectangle((cx, 136 * k, cx + 3 * k, 170 * k), fill=(60, 64, 80))
+    d.rounded_rectangle(b(36, 190, 520, 200), radius=5 * k, fill=(230, 232, 240))
+    d.ellipse(b(36, 236, 80, 280), fill=(196, 200, 214))
     late = tg >= T["overdue"]
     label = "Overdue" if late else "Due Friday"
-    fp = A.font("SemiBold", 28)
-    pw = fp.getlength(label) + 40
-    d.rounded_rectangle((TK_W - 36 - pw, 234, TK_W - 36, 282), radius=24, fill=(255, 224, 224) if late else (230, 232, 240))
-    d.text((TK_W - 36 - pw / 2, 258), label, font=fp, fill=(176, 30, 34) if late else (90, 94, 110), anchor="mm")
+    fp = A.font("SemiBold", 28 * k)
+    pw = fp.getlength(label) / k + 40
+    d.rounded_rectangle(b(TK_W - 36 - pw, 234, TK_W - 36, 282), radius=24 * k, fill=(255, 224, 224) if late else (230, 232, 240))
+    d.text(b(TK_W - 36 - pw / 2, 258), label, font=fp, fill=(176, 30, 34) if late else (90, 94, 110), anchor="mm")
     sa = clamp((tg - T["stamp"]) / 0.4)
     if sa > 0:
-        d.text((100, 242), "Edited 3 weeks ago", font=A.font("Medium", 26), fill=(120, 124, 140, int(255 * sa)))
+        d.text(b(100, 242), "Edited 3 weeks ago", font=A.font("Medium", 26 * k), fill=(120, 124, 140, int(255 * sa)))
     return im
 
 
 def ticket_place(tg):
+    if tg < T["dock"]:      # open tight on the description field, then pull back to the whole ticket
+        p = smooth((tg - T["pull"]) / 0.8)
+        z = lerp(TK_K, 1.0, p)
+        fx, fy = TK_FOCUS
+        return lerp(540 - (fx - TK_W / 2) * TK_K, TK_SOLO[0], p), lerp(900 - (fy - TK_H / 2) * TK_K, TK_SOLO[1], p), z, 1.0
     p = smooth((tg - T["dock"]) / 0.7)
     x, y, s = (lerp(a, b, p) for a, b in zip(TK_SOLO, TK_DOCK))
     dim = lerp(1.0, 0.6, p) if tg < T["compare"] else lerp(0.6, 1.0, smooth((tg - T["compare"]) / 0.5))
@@ -125,78 +141,23 @@ def ticket_place(tg):
 
 def draw_ticket(img, tg):
     x, y, s, dim = ticket_place(tg)
-    intro = clamp((tg - T["one"]) / 0.4)
-    if intro <= 0:
-        return
-    s *= lerp(0.8, 1.0, spring(intro))
-    dim *= clamp(intro * 1.5)
     spr = ticket_sprite(tg)
-    if s < 0.995:
+    if s < TK_K - 0.005:
         spr = spr.resize((int(TK_W * s), int(TK_H * s)), Image.LANCZOS)
     if dim < 0.99:
         spr.putalpha(spr.split()[3].point(lambda v: int(v * dim)))
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle((x - spr.width / 2 + 6, y - spr.height / 2 + 14, x + spr.width / 2 + 6, y + spr.height / 2 + 16),
-                                         radius=24, fill=(0, 0, 0, int(110 * dim)))
+                                         radius=24 * s, fill=(0, 0, 0, int(110 * dim)))
     img.alpha_composite(sh)
-    img.alpha_composite(spr, (int(x - spr.width / 2), int(y - spr.height / 2)))
+    ox, oy = int(x - spr.width / 2), int(y - spr.height / 2)
+    img.alpha_composite(spr, (max(ox, 0), max(oy, 0)), (max(-ox, 0), max(-oy, 0)))
 
 
 def ticket_title_box(docked):
     x, y, s = TK_DOCK if docked else TK_SOLO
     x0, y0 = x - TK_W * s / 2 + 36 * s, y - TK_H * s / 2 + 60 * s
     return (x0, y0, x0 + A.font("Bold", 46).getlength(TITLE) * s, y0 + 54 * s)
-
-
-# ---------------------------------------------------------------- the opening: a backlog avalanche
-MINI_W, MINI_H = 340, 124
-_minis = {}
-
-
-def mini(seed):
-    """A near-empty ticket from the backlog: a title bar, one short line, a date pill."""
-    if seed not in _minis:
-        r = random.Random(seed)
-        im = Image.new("RGBA", (MINI_W, MINI_H), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im, "RGBA")
-        d.rounded_rectangle((0, 0, MINI_W - 1, MINI_H - 1), radius=14, fill=(246, 246, 250, 255), outline=(206, 208, 220, 255), width=2)
-        d.rounded_rectangle((18, 20, 18 + r.uniform(120, 230), 38), radius=6, fill=(54, 58, 74, 255))
-        d.rounded_rectangle((18, 54, 18 + r.uniform(40, 110), 64), radius=5, fill=(214, 216, 226, 255))
-        d.ellipse((18, 84, 42, 108), fill=(196, 200, 214, 255))
-        d.rounded_rectangle((MINI_W - 96, 84, MINI_W - 18, 108), radius=12, fill=(255, 224, 224, 255) if r.random() < 0.4 else (230, 232, 240, 255))
-        _minis[seed] = im.rotate(r.uniform(-9, 9), Image.BICUBIC, expand=True)
-    return _minis[seed]
-
-
-def avalanche(img, tg):
-    if tg > T["blow"] + 0.6:
-        return
-    r = random.Random(21)
-    k = 0
-    for row_ in range(7):
-        for col in range(3):
-            k += 1
-            rx = 200 + col * 340 + r.uniform(-40, 40)
-            ry = 600 + row_ * 112 + r.uniform(-24, 24)
-            side = r.choice((-1, 1))
-            sx, sy = (rx + side * 1100, ry + r.uniform(-200, 200)) if r.random() < 0.75 else (rx + r.uniform(-200, 200), ry + 1300)
-            t0 = r.uniform(-1.3, 0.75)
-            p = ease_out((tg - t0) / 0.5)
-            if p <= 0:
-                continue
-            x, y = lerp(sx, rx, p), lerp(sy, ry, p)
-            q = clamp((tg - T["blow"] - r.uniform(0, 0.12)) / 0.45)
-            if q > 0:
-                dx, dy = rx - 540, ry - 1000
-                n = math.hypot(dx, dy) or 1
-                x, y = x + (1 if dx >= 0 else -1) * 1500 * q * q, y + dy / n * 260 * q * q
-            spr = mini(k)
-            if q > 0:
-                spr = spr.copy()
-                spr.putalpha(spr.split()[3].point(lambda v: int(v * (1 - q))))
-            ox, oy = int(x - spr.width / 2), int(y - spr.height / 2)
-            if -spr.width < ox < W and -spr.height < oy < H:
-                img.alpha_composite(spr, (max(ox, 0), max(oy, 0)), (max(-ox, 0), max(-oy, 0)))
 
 
 # ---------------------------------------------------------------- the Dandy piece
@@ -343,7 +304,6 @@ def frame(tg):
     draw_card(img, tg)
     draw_db(img, tg)
     draw_agent(img, tg)
-    avalanche(img, tg)
     draw_ticket(img, tg)
     for i, (name, _) in enumerate(INPUTS):                      # column names come up from the database
         token(img, name, (tg - T["inputs"][i]) / 0.5, DB_XY, (COL_L + ROW_W / 2, ROW_Y + i * ROW_H + 23), (20, 90, 120))
@@ -370,7 +330,7 @@ def qa_scenes(starts, durs, captions):
                 lines, _, _, box = A.phrase_layout(CV, text)
                 laid.append(S.text_el("phrase", text.replace("|", " "), box, role="headline", lines=lines, enter_at=max(0, t_in - starts[sid]),
                                       exit_at=t_out - starts[sid]))
-        laid.append(S.text_el("ticket title", TITLE, ticket_title_box(sid not in ("thin", "why")), enter_at=T["one"] if sid == "thin" else 0))
+        laid.append(S.text_el("ticket title", TITLE, ticket_title_box(sid not in ("thin", "why")), enter_at=T["pull"] + 0.8 if sid == "thin" else 0))
         if sid not in ("thin", "why", "turn"):
             laid.append(S.text_el("piece title", TITLE, card_title_box()))
         for i, (s, e, tx) in enumerate(captions):
@@ -382,9 +342,8 @@ def qa_scenes(starts, durs, captions):
 
 
 def events():
-    ev = [(T["type"] + i / 10, "tick", dict(gain=0.1), -0.2) for i in range(len(TODO))]
-    ev += [(0.05 + 0.16 * i, "pop", dict(gain=0.16, f=300 + 40 * (i % 5)), -0.6 + 0.3 * (i % 5)) for i in range(10)]
-    ev += [(0.0, "whoosh", dict(gain=0.26, dur=0.9), 0.0), (T["blow"], "whoosh", dict(gain=0.34, dur=0.6), 0.0), (T["one"] + 0.1, "pop", dict(gain=0.26, f=520), 0.0)]
+    ev = [(T["type"] + i / CPS, "tick", dict(gain=0.16), -0.2) for i in range(len(TODO))]
+    ev += [(T["pull"], "whoosh", dict(gain=0.24, dur=0.8), 0.0)]
     ev += [(T["overdue"], "pop", dict(gain=0.28, f=170), 0.3), (T["dock"], "whoosh", dict(gain=0.28, dur=0.6), 0.0),
            (T["card"] + 0.1, "chime", dict(gain=0.28, f0=784), 0.0), (T["agent"], "pop", dict(gain=0.22, f=620), 0.4),
            (T["db"], "pop", dict(gain=0.22, f=420), -0.4)]
@@ -425,7 +384,7 @@ def render(stills=False, final=False):
         return False
     tmp = tempfile.mkdtemp(prefix="dandy-detail-")
     n = int(round(total * FPS))
-    picks = {int(t * FPS) for t in (0, 0.9, 1.6, 1.95, 2.3, 4.6, 7.4, 10.5, 13.6, 16.5, 18.7, 21.5, 24, 26.4, 28, 29.6, 30.6, 34, 38.5)}
+    picks = {int(t * FPS) for t in (0, 1.2, 2.2, 2.7, 3.4, 7.4, 10.5, 13.6, 16.5, 18.7, 21.5, 24, 26.4, 28, 29.6, 30.6, 34, 38.5)}
     last = None
     for i in range(n):
         if stills and i not in picks:

@@ -9,24 +9,25 @@ and stall. Dandy is the tower: one live plan every agent checks before it moves 
 lights; red only marks trouble, purple only appears with the tower. Renderer:
 videos/22-control-tower/airport/render_airport.py.
 
-**Length:** about 39.5 s at placeholder timing. Status: first rendition Nov 30 (silent); Charlie records next.
+**Length:** 43.1 s with Charlie's narration and music (recorded Nov 30, reworded in places; voiceover/airport.json).
+Status: final render Nov 30. The beat table below is the placeholder plan; real cues are in voiceover/airport.json.
 
-## Narration
+## Narration, as recorded
 
 Picture an airport at night. Every plane is an AI agent. Fast. Capable. Ready to go.
 
-There's just one problem. No tower.
+There's just one problem. There's no tower.
 
 Every pilot is flying off their own flight plan. Two line up for the same runway. One lands at a gate that's
-already taken. One has been circling for an hour, and nobody knows.
+already taken. One has been circling for an hour, and nobody knows it.
 
-No pilot is the problem. Nobody can see the whole airport.
+No pilot is the problem. It's that nobody can see the whole airport.
 
 Dandy is the tower. One live plan that every agent checks before it moves and updates when it lands.
 
-Same planes. No near misses.
+The same planes, but no near misses.
 
-Dandy. The planning tool built for AI agents.
+Dandy, the planning tool built for AI agents.
 
 ## Beats (placeholder seconds)
 

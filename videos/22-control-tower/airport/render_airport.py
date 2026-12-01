@@ -321,7 +321,7 @@ def circle_pos(t):
 
 
 # timing: placeholder, replaced by voiceover/airport.json once Charlie records (see the end of this block)
-C = dict(title_out=2.2, notower=6.0, chaos=9.0, roll=11.6, stop=13.0, gate_stop=15.5, circle_mark=17.2, whole=19.5,
+C = dict(title_out=2.2, notower=6.0, chaos=9.0, roll=11.6, stop=13.0, gate_stop=15.5, circle_mark=17.2, whole=19.5, whole_big=21.1,
          rise=22.6, sweep=23.4, reveal=(23.9, 24.2, 24.5, 24.8), go_p3=24.4, go_p4=24.8, go_p6=27.0, go_p2=27.0,
          park_p4=28.0, land_p6=31.3, park_p3=32.2, resolve=29.5, close=33.5, end=36.5, total=39.5)
 if os.path.exists(VO):
@@ -343,8 +343,9 @@ def build():
                      (g3 + 2.2, 1400, A_Y, 0), (g3 + 2.8, 1450, 760, 0), (g3 + 3.4, 1450, 850, 0), (g3 + 4.0, 1400, T1_Y, 0),
                      (c["park_p3"] - 1.6, 1100, T1_Y, 0), (c["park_p3"] - 0.8, 1100, 930, 0), (c["park_p3"], 1100, 975, 0)], TAILS[2], h0=-90)
     g4 = c["go_p4"]
-    P["p4"] = Plane([(0, T3_X, 1760, 0), (6.0, T3_X, 1180, 0), (9.4, T3_X, 1050, 0), (10.2, 330, LANE_Y, 0), (12.0, 600, LANE_Y, 0),
-                     (14.3, 840, LANE_Y, 0), (14.9, 876, 1030, 0), (c["gate_stop"], 880, 1062, 0), (g4, 880, 1062, 0), (g4 + 0.8, 925, LANE_Y, 0),
+    gs = c["gate_stop"]
+    P["p4"] = Plane([(0, T3_X, 1760, 0), (gs - 9.5, T3_X, 1180, 0), (gs - 6.1, T3_X, 1050, 0), (gs - 5.3, 330, LANE_Y, 0), (gs - 3.5, 600, LANE_Y, 0),
+                     (gs - 1.2, 840, LANE_Y, 0), (gs - 0.6, 876, 1030, 0), (gs, 880, 1062, 0), (g4, 880, 1062, 0), (g4 + 0.8, 925, LANE_Y, 0),
                      (g4 + 1.8, 1035, LANE_Y, 0), (g4 + 2.4, 1060, 1070, 0), (c["park_p4"], 1060, STAND_Y, 0)], TAILS[3], h0=0)
     g6 = c["go_p6"]
     P["p6"] = Plane([(g6 - 0.3, *circle_pos(g6 - 0.3)), (g6, *circle_pos(g6)), (g6 + 1.2, 180, 210, 1.0), (g6 + 2.1, -180, 300, 1.0), (g6 + 2.8, -330, 500, 0.9),
@@ -366,8 +367,8 @@ CAM[:] = [
     (C["roll"] + 0.8, 800, 760, 1.02), (C["stop"] + 0.6, 800, 740, 1.08),
     (C["gate_stop"] - 1.2, 880, 1120, 1.08), (C["gate_stop"] + 0.4, 880, 1110, 1.16),
     (C["circle_mark"] - 0.6, 800, 420, 0.92), (C["whole"] - 0.1, 800, 430, 0.96),
-    (C["whole"] + 1.4, 830, 1120, 0.74), (C["rise"], 850, 1150, 0.74),
-    (C["sweep"] + 0.6, 920, 1220, 0.73), (C["resolve"], 910, 1240, 0.73),
+    (C["whole"] + 1.4, 830, 1120, 0.74), (C["rise"] - 0.35, 1230, 1110, 0.98), (C["rise"] + 1.0, 1260, 1090, 1.04),
+    (C["sweep"] + 1.4, 920, 1220, 0.73), (C["resolve"], 910, 1240, 0.73),
     (C["close"], 890, 1260, 0.72), (C["end"], 860, 1300, 0.66), (99, 860, 1300, 0.66),
 ]
 
@@ -626,7 +627,7 @@ def frame(tg):
         draw_plane(img, c, p, tg)
     # trouble, marked in red until each route is revealed
     off = {"rwy": C["reveal"][1] + 0.3, "gate": C["reveal"][2] + 0.3, "circ": C["reveal"][3] + 0.3}
-    big = 1.0 + 0.35 * max(0.0, 1 - abs(tg - C["whole"] - 1.6) / 1.2)
+    big = 1.0 + 0.35 * max(0.0, 1 - abs(tg - C["whole_big"]) / 1.2)
     marker(img, *to_s(c, 800, A_Y), ease_out((tg - C["stop"]) / 0.25) * (1 - clamp((tg - off["rwy"]) / 0.3)), tg, big)
     marker(img, *to_s(c, 880, 1128), ease_out((tg - C["gate_stop"]) / 0.25) * (1 - clamp((tg - off["gate"]) / 0.3)), tg, big)
     cx_, cy_, _ = PLANES["p6"].pos(tg)

@@ -353,15 +353,15 @@
       "look": "Airport at night (new, no Look node yet)",
       "script_path": "videos/22-control-tower/script.md",
       "renderer_path": "videos/22-control-tower/airport/render_airport.py",
-      "duration_s": 39.5,
+      "duration_s": 43.11,
       "script_status": "approved",
-      "narration_status": "pending",
-      "render_status": "preview",
+      "narration_status": "recorded",
+      "render_status": "final",
       "posted": {
         "platforms": [],
         "links": {}
       },
-      "notes": "Business/planning push (Nov 30). Airport at night, planes as AI agents, no tower; Dandy is the tower: one live plan agents check and update. First rendition Nov 30, silent at placeholder timing, checks pass. Charlie records narration next; cues go in voiceover/airport.json. On branch video-22-control-tower (19 to 21 are on their own branches). Not in Drive."
+      "notes": "Business/planning push (Nov 30). Airport at night, planes as AI agents, no tower; Dandy is the tower: one live plan agents check and update. First rendition Nov 30, silent at placeholder timing, checks pass. Charlie records narration next; cues go in voiceover/airport.json. On branch video-22-control-tower (19 to 21 are on their own branches). Not in Drive. Final Nov 30: Charlie recorded with his music, rewording a few lines; scenes cut to his words, the camera pushes in on the tower as it rises, voice +7 dB to about -17 LUFS, music faded over the last 1.5 s. Checks pass. Not posted."
     }
   ]
 }

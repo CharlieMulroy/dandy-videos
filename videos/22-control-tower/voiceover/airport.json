@@ -1,0 +1,716 @@
+{
+ "file": "videos/22-control-tower/voiceover/charlie-with-music.wav",
+ "mixed": true,
+ "offset_s": 0.0,
+ "voice_db": 7.0,
+ "bed_db": -13,
+ "fade_out": [
+  41.6,
+  1.5
+ ],
+ "note": "Charlie's export 'Airport.wav' (Nov 30): narration with his music, 43.11 s; he reworded a few lines ('There's no tower', 'and nobody knows it', 'It's that nobody can see the whole airport', 'The same planes, but no near misses', 'Dandy, the planning tool built for AI agents'). Words transcribed (whisper small.en via sherpa-onnx) then timed with pocketsphinx forced alignment in stretches (voiceover/align_segments.py with segments.txt). Speech 0.9 to 39.0 s; music runs to the end with no fade, so it is faded over the last 1.5 s. Export measures -24 LUFS, so +7 dB.",
+ "cues": {
+  "title_out": 2.2,
+  "notower": 7.9,
+  "chaos": 10.9,
+  "roll": 14.0,
+  "stop": 15.2,
+  "gate_stop": 17.3,
+  "circle_mark": 18.7,
+  "whole": 21.3,
+  "whole_big": 24.8,
+  "rise": 26.3,
+  "sweep": 27.1,
+  "reveal": [
+   28.2,
+   28.5,
+   28.8,
+   29.1
+  ],
+  "go_p3": 28.7,
+  "go_p4": 29.2,
+  "go_p6": 30.0,
+  "go_p2": 30.5,
+  "park_p4": 31.9,
+  "land_p6": 34.3,
+  "park_p3": 35.0,
+  "resolve": 33.0,
+  "close": 36.0,
+  "end": 39.3,
+  "total": 43.11
+ },
+ "lines": [
+  [
+   0.9,
+   2.39,
+   "Picture an airport at night."
+  ],
+  [
+   2.93,
+   4.84,
+   "Every plane is an AI agent."
+  ],
+  [
+   5.27,
+   7.34,
+   "Fast. Capable. Ready to go."
+  ],
+  [
+   8.05,
+   9.0,
+   "There's just one problem."
+  ],
+  [
+   9.63,
+   10.42,
+   "There's no tower."
+  ],
+  [
+   11.16,
+   12.3,
+   "Every pilot is flying"
+  ],
+  [
+   12.3,
+   13.59,
+   "off their own flight plan."
+  ],
+  [
+   14.0,
+   14.58,
+   "Two line up"
+  ],
+  [
+   14.58,
+   15.48,
+   "for the same runway."
+  ],
+  [
+   15.6,
+   16.7,
+   "One lands at a gate"
+  ],
+  [
+   16.7,
+   17.62,
+   "that's already taken."
+  ],
+  [
+   17.95,
+   19.11,
+   "One has been circling"
+  ],
+  [
+   19.11,
+   19.71,
+   "for an hour,"
+  ],
+  [
+   19.71,
+   20.54,
+   "and nobody knows it."
+  ],
+  [
+   21.59,
+   23.0,
+   "No pilot is the problem."
+  ],
+  [
+   23.46,
+   24.59,
+   "It's that nobody can see"
+  ],
+  [
+   24.59,
+   25.71,
+   "the whole airport."
+  ],
+  [
+   26.42,
+   27.73,
+   "Dandy is the tower."
+  ],
+  [
+   28.15,
+   29.01,
+   "One live plan"
+  ],
+  [
+   29.01,
+   30.04,
+   "that every agent checks"
+  ],
+  [
+   30.04,
+   30.92,
+   "before it moves"
+  ],
+  [
+   31.25,
+   32.62,
+   "and updates when it lands."
+  ],
+  [
+   33.15,
+   34.03,
+   "The same planes,"
+  ],
+  [
+   34.26,
+   35.54,
+   "but no near misses."
+  ],
+  [
+   36.26,
+   36.68,
+   "Dandy,"
+  ],
+  [
+   36.92,
+   37.67,
+   "the planning tool"
+  ],
+  [
+   37.67,
+   39.29,
+   "built for AI agents."
+  ]
+ ],
+ "words": [
+  {
+   "word": "picture",
+   "start": 0.9,
+   "end": 1.4
+  },
+  {
+   "word": "an",
+   "start": 1.4,
+   "end": 1.48
+  },
+  {
+   "word": "airport",
+   "start": 1.48,
+   "end": 1.93
+  },
+  {
+   "word": "at",
+   "start": 1.93,
+   "end": 2.11
+  },
+  {
+   "word": "night",
+   "start": 2.11,
+   "end": 2.39
+  },
+  {
+   "word": "every",
+   "start": 2.93,
+   "end": 3.2
+  },
+  {
+   "word": "plane",
+   "start": 3.2,
+   "end": 3.67
+  },
+  {
+   "word": "is",
+   "start": 3.67,
+   "end": 3.86
+  },
+  {
+   "word": "an",
+   "start": 3.86,
+   "end": 3.98
+  },
+  {
+   "word": "a",
+   "start": 3.98,
+   "end": 4.15
+  },
+  {
+   "word": "i",
+   "start": 4.15,
+   "end": 4.31
+  },
+  {
+   "word": "agent",
+   "start": 4.31,
+   "end": 4.84
+  },
+  {
+   "word": "fast",
+   "start": 5.27,
+   "end": 5.75
+  },
+  {
+   "word": "capable",
+   "start": 5.89,
+   "end": 6.42
+  },
+  {
+   "word": "ready",
+   "start": 6.67,
+   "end": 6.95
+  },
+  {
+   "word": "to",
+   "start": 6.95,
+   "end": 7.08
+  },
+  {
+   "word": "go",
+   "start": 7.08,
+   "end": 7.34
+  },
+  {
+   "word": "there's",
+   "start": 8.05,
+   "end": 8.23
+  },
+  {
+   "word": "just",
+   "start": 8.23,
+   "end": 8.44
+  },
+  {
+   "word": "one",
+   "start": 8.44,
+   "end": 8.63
+  },
+  {
+   "word": "problem",
+   "start": 8.63,
+   "end": 9.0
+  },
+  {
+   "word": "there's",
+   "start": 9.63,
+   "end": 9.85
+  },
+  {
+   "word": "no",
+   "start": 9.85,
+   "end": 9.99
+  },
+  {
+   "word": "tower",
+   "start": 9.99,
+   "end": 10.42
+  },
+  {
+   "word": "every",
+   "start": 11.16,
+   "end": 11.42
+  },
+  {
+   "word": "pilot",
+   "start": 11.42,
+   "end": 11.86
+  },
+  {
+   "word": "is",
+   "start": 11.86,
+   "end": 11.99
+  },
+  {
+   "word": "flying",
+   "start": 11.99,
+   "end": 12.3
+  },
+  {
+   "word": "off",
+   "start": 12.3,
+   "end": 12.44
+  },
+  {
+   "word": "their",
+   "start": 12.44,
+   "end": 12.61
+  },
+  {
+   "word": "own",
+   "start": 12.61,
+   "end": 12.79
+  },
+  {
+   "word": "flight",
+   "start": 12.79,
+   "end": 13.03
+  },
+  {
+   "word": "plan",
+   "start": 13.03,
+   "end": 13.59
+  },
+  {
+   "word": "two",
+   "start": 14.0,
+   "end": 14.2
+  },
+  {
+   "word": "line",
+   "start": 14.2,
+   "end": 14.44
+  },
+  {
+   "word": "up",
+   "start": 14.44,
+   "end": 14.58
+  },
+  {
+   "word": "for",
+   "start": 14.58,
+   "end": 14.66
+  },
+  {
+   "word": "the",
+   "start": 14.66,
+   "end": 14.74
+  },
+  {
+   "word": "same",
+   "start": 14.74,
+   "end": 15.02
+  },
+  {
+   "word": "runway",
+   "start": 15.02,
+   "end": 15.48
+  },
+  {
+   "word": "one",
+   "start": 15.6,
+   "end": 16.06
+  },
+  {
+   "word": "lands",
+   "start": 16.06,
+   "end": 16.29
+  },
+  {
+   "word": "at",
+   "start": 16.29,
+   "end": 16.4
+  },
+  {
+   "word": "a",
+   "start": 16.4,
+   "end": 16.43
+  },
+  {
+   "word": "gate",
+   "start": 16.43,
+   "end": 16.7
+  },
+  {
+   "word": "that's",
+   "start": 16.7,
+   "end": 16.87
+  },
+  {
+   "word": "already",
+   "start": 16.87,
+   "end": 17.28
+  },
+  {
+   "word": "taken",
+   "start": 17.28,
+   "end": 17.62
+  },
+  {
+   "word": "one",
+   "start": 17.95,
+   "end": 18.36
+  },
+  {
+   "word": "has",
+   "start": 18.36,
+   "end": 18.52
+  },
+  {
+   "word": "been",
+   "start": 18.52,
+   "end": 18.64
+  },
+  {
+   "word": "circling",
+   "start": 18.64,
+   "end": 19.11
+  },
+  {
+   "word": "for",
+   "start": 19.11,
+   "end": 19.28
+  },
+  {
+   "word": "an",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "word": "hour",
+   "start": 19.36,
+   "end": 19.71
+  },
+  {
+   "word": "and",
+   "start": 19.71,
+   "end": 19.88
+  },
+  {
+   "word": "nobody",
+   "start": 19.88,
+   "end": 20.19
+  },
+  {
+   "word": "knows",
+   "start": 20.19,
+   "end": 20.46
+  },
+  {
+   "word": "it",
+   "start": 20.46,
+   "end": 20.54
+  },
+  {
+   "word": "no",
+   "start": 21.59,
+   "end": 21.75
+  },
+  {
+   "word": "pilot",
+   "start": 21.75,
+   "end": 22.3
+  },
+  {
+   "word": "is",
+   "start": 22.45,
+   "end": 22.57
+  },
+  {
+   "word": "the",
+   "start": 22.57,
+   "end": 22.63
+  },
+  {
+   "word": "problem",
+   "start": 22.63,
+   "end": 23.0
+  },
+  {
+   "word": "it's",
+   "start": 23.46,
+   "end": 23.57
+  },
+  {
+   "word": "that",
+   "start": 23.57,
+   "end": 23.72
+  },
+  {
+   "word": "nobody",
+   "start": 23.72,
+   "end": 24.21
+  },
+  {
+   "word": "can",
+   "start": 24.21,
+   "end": 24.39
+  },
+  {
+   "word": "see",
+   "start": 24.39,
+   "end": 24.59
+  },
+  {
+   "word": "the",
+   "start": 24.59,
+   "end": 24.74
+  },
+  {
+   "word": "whole",
+   "start": 24.74,
+   "end": 25.08
+  },
+  {
+   "word": "airport",
+   "start": 25.08,
+   "end": 25.71
+  },
+  {
+   "word": "dandy",
+   "start": 26.42,
+   "end": 27.02
+  },
+  {
+   "word": "is",
+   "start": 27.02,
+   "end": 27.27
+  },
+  {
+   "word": "the",
+   "start": 27.27,
+   "end": 27.35
+  },
+  {
+   "word": "tower",
+   "start": 27.35,
+   "end": 27.73
+  },
+  {
+   "word": "one",
+   "start": 28.15,
+   "end": 28.47
+  },
+  {
+   "word": "live",
+   "start": 28.47,
+   "end": 28.67
+  },
+  {
+   "word": "plan",
+   "start": 28.67,
+   "end": 29.01
+  },
+  {
+   "word": "that",
+   "start": 29.01,
+   "end": 29.19
+  },
+  {
+   "word": "every",
+   "start": 29.19,
+   "end": 29.47
+  },
+  {
+   "word": "agent",
+   "start": 29.47,
+   "end": 29.76
+  },
+  {
+   "word": "checks",
+   "start": 29.76,
+   "end": 30.04
+  },
+  {
+   "word": "before",
+   "start": 30.04,
+   "end": 30.4
+  },
+  {
+   "word": "it",
+   "start": 30.4,
+   "end": 30.46
+  },
+  {
+   "word": "moves",
+   "start": 30.46,
+   "end": 30.92
+  },
+  {
+   "word": "and",
+   "start": 31.25,
+   "end": 31.43
+  },
+  {
+   "word": "updates",
+   "start": 31.43,
+   "end": 31.82
+  },
+  {
+   "word": "when",
+   "start": 31.82,
+   "end": 32.04
+  },
+  {
+   "word": "it",
+   "start": 32.04,
+   "end": 32.12
+  },
+  {
+   "word": "lands",
+   "start": 32.12,
+   "end": 32.62
+  },
+  {
+   "word": "the",
+   "start": 33.15,
+   "end": 33.25
+  },
+  {
+   "word": "same",
+   "start": 33.25,
+   "end": 33.5
+  },
+  {
+   "word": "planes",
+   "start": 33.5,
+   "end": 34.03
+  },
+  {
+   "word": "but",
+   "start": 34.26,
+   "end": 34.41
+  },
+  {
+   "word": "no",
+   "start": 34.41,
+   "end": 34.67
+  },
+  {
+   "word": "near",
+   "start": 34.67,
+   "end": 34.91
+  },
+  {
+   "word": "misses",
+   "start": 34.91,
+   "end": 35.54
+  },
+  {
+   "word": "dandy",
+   "start": 36.26,
+   "end": 36.68
+  },
+  {
+   "word": "the",
+   "start": 36.92,
+   "end": 36.99
+  },
+  {
+   "word": "planning",
+   "start": 36.99,
+   "end": 37.38
+  },
+  {
+   "word": "tool",
+   "start": 37.38,
+   "end": 37.67
+  },
+  {
+   "word": "built",
+   "start": 37.67,
+   "end": 37.98
+  },
+  {
+   "word": "for",
+   "start": 37.98,
+   "end": 38.24
+  },
+  {
+   "word": "a",
+   "start": 38.24,
+   "end": 38.49
+  },
+  {
+   "word": "i",
+   "start": 38.49,
+   "end": 38.68
+  },
+  {
+   "word": "agents",
+   "start": 38.68,
+   "end": 39.29
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "note": "One row per video. Source of truth for where each video stands; mirrors the Video Catalog node in Dandy (product: Dandy Video Studio). Update when a script is approved, a render is made, narration is recorded or a video is posted. Null means not confirmed yet.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "videos": [
     {
       "number": "01",
@@ -344,6 +344,24 @@
         "links": {}
       },
       "notes": "From Nick's idea (coding changed, planning should too), Jira as a single spoken name-drop. Charlie recorded first (word for word, with music) and asked for a livelier build: a time-lapse of coding through the eras against a planning corner that never changes, whip-pan, split screen, notes falling by noon, gust to Dandy's map. First render Nov 28 at final quality, checks pass, about -18.5 LUFS. Waiting on his notes. Not in Drive."
+    },
+    {
+      "number": "22",
+      "slug": "22-control-tower",
+      "title": "The Control Tower",
+      "kind": "metaphor",
+      "look": "Airport at night (new, no Look node yet)",
+      "script_path": "videos/22-control-tower/script.md",
+      "renderer_path": "videos/22-control-tower/airport/render_airport.py",
+      "duration_s": 39.5,
+      "script_status": "approved",
+      "narration_status": "pending",
+      "render_status": "preview",
+      "posted": {
+        "platforms": [],
+        "links": {}
+      },
+      "notes": "Business/planning push (Nov 30). Airport at night, planes as AI agents, no tower; Dandy is the tower: one live plan agents check and update. First rendition Nov 30, silent at placeholder timing, checks pass. Charlie records narration next; cues go in voiceover/airport.json. On branch video-22-control-tower (19 to 21 are on their own branches). Not in Drive."
     }
   ]
 }
